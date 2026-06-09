@@ -16,4 +16,4 @@
 - 🌱 I’m currently learning how Retrieval-Augmented Generation works and how to use it.
 - ❤️ I love programming, problem solving in general.
 - ⚡ Fun fact: If I’m not typing on a keyboard (⌨️), I’m playing one (🎹)
-- 📫 Here's how to reach me: mail.samtags@gmail.com - Feel free to reach out!
+- 📫 Here's how to reach me: mail.samtagalog@gmail.com - Feel free to reach out!
